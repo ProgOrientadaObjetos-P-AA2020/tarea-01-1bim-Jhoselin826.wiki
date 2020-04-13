@@ -1,3 +1,12 @@
+# Funciones Básicas del Uso del Softward Día-UML
+
+* La aplicación nos ayudara para la creación de diagramas
+
+* Nos permitirá visualizar gráficamente como se presentare el código para que pueda entender el cliente.
+
+* Nos facilitará la presentación de la documentación para que después pueda obtener una revisión
+
+## Como instalar la Aplicación del Día
 1. Ingresamos a la página de descarga (https://sourceforge.net/projects/dia-installer/)
 
 2. Buscamos donde dice DESCARGAR para nuestro sistema 
