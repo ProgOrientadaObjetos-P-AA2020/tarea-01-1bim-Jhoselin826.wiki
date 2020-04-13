@@ -2,9 +2,11 @@
 
 * La aplicación nos ayudara para la creación de diagramas
 
-* Nos permitirá visualizar gráficamente como se presentare el código para que pueda entender el cliente.
+* Nos permitirá visualizar gráficamente como se presentare el código.
 
-* Nos facilitará la presentación de la documentación para que después pueda obtener una revisión
+* Nos facilitará la presentación de la documentación para que después pueda obtener una revisión.
+
+* Esta ofrece un estándar para describir un “plano” del sistema (modelo), incluyendo aspectos conceptuales tales como procesos de negocio, funciones del sistema, y aspectos concretos como expresiones de lenguajes de programación, esquemas de bases de datos y compuestos reciclados.
 
 ## Como instalar la Aplicación del Día
 1. Ingresamos a la página de descarga (https://sourceforge.net/projects/dia-installer/)
